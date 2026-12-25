@@ -1,0 +1,41 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+.venv/
+*.egg-info/
+dist/
+build/
+
+# Testing & linting
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Local assessment outputs (track final lightweight deliverables; ignore heavy traces/logs)
+output/*
+!output/.gitkeep
+!output/al_mg_init.tdb
+!output/al_mg_mcmc.tdb
+!output/posterior_parameter_summary.csv
+!output/invariant_reactions.json
+
+# Track publication-grade figures for README rendering
+figures/*
+!figures/.gitkeep
+!figures/al_mg_phase_diagram_uq.png
+!figures/al_mg_thermochemical_validation.png
+!figures/mcmc_lnprob_trace.png
+!figures/mcmc_corner_plot.png
+
+.ipynb_checkpoints/
+.idea/
+.DS_Store
+
+# Logs & temporary files
+*.log
+*.tmp

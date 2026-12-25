@@ -1,0 +1,13 @@
+system:
+  phase_models: configs/phases.json
+  datasets: datasets
+
+generate_parameters:
+  excess_model: linear
+  ref_state: SGTE91
+  ridge_alpha: null
+
+output:
+  output_db: output/al_mg_init.tdb
+  verbosity: 2
+  logfile: output/generate_params.log

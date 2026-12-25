@@ -1,0 +1,15 @@
+﻿# Core CALPHAD & Bayesian parameter optimization stack
+# Requires Python 3.11+ (tested with Python 3.13, pycalphad 0.12.1, espei 0.10.0)
+pycalphad>=0.12.1
+espei>=0.10.0
+emcee>=2.2.1,<3
+corner>=2.2.2
+
+# Scientific computing & plotting
+numpy>=1.24.0
+scipy>=1.10.0
+matplotlib>=3.7.0
+PyYAML>=6.0
+
+# Optional development & testing utilities
+pytest>=7.4.0

@@ -1,0 +1,81 @@
+{
+  "components": [
+    "AL",
+    "MG",
+    "VA"
+  ],
+  "phases": [
+    "AL12MG17"
+  ],
+  "solver": {
+    "mode": "manual",
+    "sublattice_site_ratios": [
+      5,
+      12,
+      12
+    ],
+    "sublattice_configurations": [
+      [
+        [
+          "MG"
+        ],
+        [
+          "MG"
+        ],
+        [
+          "AL"
+        ]
+      ],
+      [
+        [
+          "MG"
+        ],
+        [
+          "AL"
+        ],
+        [
+          "AL"
+        ]
+      ],
+      [
+        [
+          "MG"
+        ],
+        [
+          "MG"
+        ],
+        [
+          "MG"
+        ]
+      ],
+      [
+        [
+          "MG"
+        ],
+        [
+          "AL"
+        ],
+        [
+          "MG"
+        ]
+      ]
+    ]
+  },
+  "conditions": {
+    "P": 101325,
+    "T": 298.15
+  },
+  "output": "HM_FORM",
+  "values": [
+    [
+      [
+        -3599.0,
+        288.0,
+        4806.0,
+        6226.0
+      ]
+    ]
+  ],
+  "reference": "Zhong, Yang & Liu, Calphad 29 (2005) 303-311 (Table 3, DOI: 10.1016/j.calphad.2005.08.004)",
+  "comment": "First-principles VASP/GGA enthalpies of formation (J/mol-atom, SER: FCC_A1 Al and HCP_A3 Mg) for all four endmembers of gamma-AL12MG17 (MG)5(AL,MG)12(AL,MG)12."
+}

@@ -1,0 +1,43 @@
+{
+  "Eutectic_Al_rich (L = FCC_A1 + AL3MG2)": {
+    "T_K": 722.1,
+    "T_C": 448.9,
+    "xMg_FCC_A1": 17.28,
+    "xMg_LIQUID": 35.03,
+    "xMg_AL3MG2": 40.0,
+    "ref_Zhong2005_K": 725.1,
+    "ref_Murray1982_K": 723.15
+  },
+  "Congruent_AL3MG2 (L = AL3MG2)": {
+    "T_K": 725.0,
+    "T_C": 451.9,
+    "xMg_at_pct": 40.0,
+    "ref_Zhong2005_K": 725.7,
+    "ref_Murray1982_K": 724.15
+  },
+  "Eutectic_Central (L = AL3MG2 + AL12MG17)": {
+    "T_K": 723.4,
+    "T_C": 450.2,
+    "xMg_AL3MG2": 40.0,
+    "xMg_LIQUID": 43.1,
+    "xMg_AL12MG17": 49.28,
+    "ref_Zhong2005_K": 725.0,
+    "ref_Murray1982_K": 723.15
+  },
+  "Congruent_AL12MG17 (L = AL12MG17)": {
+    "T_K": 731.8,
+    "T_C": 458.6,
+    "xMg_at_pct": 54.0,
+    "ref_Zhong2005_K": 735.0,
+    "ref_Murray1982_K": 728.15
+  },
+  "Eutectic_Mg_rich (L = AL12MG17 + HCP_A3)": {
+    "T_K": 710.2,
+    "T_C": 437.1,
+    "xMg_AL12MG17": 61.15,
+    "xMg_LIQUID": 70.66,
+    "xMg_HCP_A3": 91.98,
+    "ref_Zhong2005_K": 712.1,
+    "ref_Murray1982_K": 710.15
+  }
+}

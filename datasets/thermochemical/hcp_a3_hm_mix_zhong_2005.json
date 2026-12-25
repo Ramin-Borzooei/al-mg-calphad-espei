@@ -1,0 +1,91 @@
+{
+  "components": [
+    "AL",
+    "MG",
+    "VA"
+  ],
+  "phases": [
+    "HCP_A3"
+  ],
+  "solver": {
+    "mode": "manual",
+    "sublattice_site_ratios": [
+      1,
+      0.5
+    ],
+    "sublattice_configurations": [
+      [
+        [
+          "AL",
+          "MG"
+        ],
+        [
+          "VA"
+        ]
+      ],
+      [
+        [
+          "AL",
+          "MG"
+        ],
+        [
+          "VA"
+        ]
+      ],
+      [
+        [
+          "AL",
+          "MG"
+        ],
+        [
+          "VA"
+        ]
+      ]
+    ],
+    "sublattice_occupancies": [
+      [
+        [
+          0.75,
+          0.25
+        ],
+        [
+          1.0
+        ]
+      ],
+      [
+        [
+          0.5,
+          0.5
+        ],
+        [
+          1.0
+        ]
+      ],
+      [
+        [
+          0.25,
+          0.75
+        ],
+        [
+          1.0
+        ]
+      ]
+    ]
+  },
+  "conditions": {
+    "P": 101325,
+    "T": 298.15
+  },
+  "output": "HM_MIX",
+  "values": [
+    [
+      [
+        525.0,
+        1174.0,
+        852.0
+      ]
+    ]
+  ],
+  "reference": "Zhong, Yang & Liu, Calphad 29 (2005) 303-311 (Table 1, DOI: 10.1016/j.calphad.2005.08.004)",
+  "comment": "First-principles VASP/GGA fully relaxed SQS enthalpy of mixing for HCP_A3 (Method 2, 0 K mapped to 298.15 K SGTE91 reference, J/mol-atom)."
+}

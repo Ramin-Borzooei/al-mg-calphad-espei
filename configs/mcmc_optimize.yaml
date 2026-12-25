@@ -1,0 +1,24 @@
+system:
+  phase_models: configs/phases.json
+  datasets: datasets
+mcmc:
+  iterations: 200
+  save_interval: 10
+  chains_per_parameter: 2
+  chain_std_deviation: 0.1
+  input_db: output/al_mg_init.tdb
+  prior:
+    name: zero
+  scheduler: dask
+  deterministic: true
+  data_weights:
+    ZPF: 10.0
+    HM: 1.0
+    ACR: 1.0
+  cores: 4
+output:
+  output_db: output/al_mg_mcmc.tdb
+  tracefile: output/trace.npy
+  probfile: output/lnprob.npy
+  verbosity: 2
+  logfile: output/mcmc_optimize.log

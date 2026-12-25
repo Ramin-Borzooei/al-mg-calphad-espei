@@ -1,0 +1,41 @@
+{
+  "components": [
+    "AL",
+    "MG",
+    "VA"
+  ],
+  "phases": [
+    "AL3MG2"
+  ],
+  "solver": {
+    "mode": "manual",
+    "sublattice_site_ratios": [
+      3,
+      2
+    ],
+    "sublattice_configurations": [
+      [
+        [
+          "AL"
+        ],
+        [
+          "MG"
+        ]
+      ]
+    ]
+  },
+  "conditions": {
+    "P": 101325,
+    "T": 298.15
+  },
+  "output": "HM_FORM",
+  "values": [
+    [
+      [
+        -3508.2
+      ]
+    ]
+  ],
+  "reference": "Zhong, Yang & Liu, Calphad 29 (2005) 303-311 (Sec. 4 & Table 4, DOI: 10.1016/j.calphad.2005.08.004)",
+  "comment": "Formation enthalpy of beta phase (-803385/229 = -3508.2 J/mol-atom, within DFT convex-hull bracket [-5318, -3370] J/mol-atom) mapped to the stoichiometric AL3MG2 (3:2) line-compound model."
+}
